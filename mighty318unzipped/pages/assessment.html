@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness Assessment | The Mighty 318</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/assessment.css">
+</head>
+<body class="assessment-page">
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <a href="../index.html" class="nav-logo">THE MIGHTY <span>318</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#coaching">Coaching</a></li>
+      <li><a href="../index.html#philosophy">Philosophy</a></li>
+      <li><a href="assessment.html" class="nav-cta">Assessment</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="../index.html#about" class="mobile-link">About</a></li>
+      <li><a href="../index.html#coaching" class="mobile-link">Coaching</a></li>
+      <li><a href="../index.html#philosophy" class="mobile-link">Philosophy</a></li>
+    </ul>
+  </div>
+
+  <!-- ASSESSMENT LAYOUT -->
+  <main class="assessment-main">
+
+    <!-- LEFT PANEL -->
+    <aside class="assessment-sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-brand">
+          <div class="section-label">Free Assessment</div>
+          <h1 class="sidebar-headline">Know where<br>you stand.</h1>
+          <div class="gold-rule"></div>
+          <p>Our AI coach will walk you through a personalised fitness assessment. Be honest — this conversation is designed to help, not judge.</p>
+          <p>At the end, you'll receive a personalised summary and a recommended path forward.</p>
+        </div>
+
+        <div class="sidebar-features">
+          <div class="sidebar-feature">
+            <span class="feature-dot"></span>
+            <span>Conversational — no forms to fill out</span>
+          </div>
+          <div class="sidebar-feature">
+            <span class="feature-dot"></span>
+            <span>Takes around 5–10 minutes</span>
+          </div>
+          <div class="sidebar-feature">
+            <span class="feature-dot"></span>
+            <span>Personalised recommendations at the end</span>
+          </div>
+          <div class="sidebar-feature">
+            <span class="feature-dot"></span>
+            <span>No commitment required</span>
+          </div>
+        </div>
+
+        <div class="sidebar-quote">
+          <blockquote>"The assessment is the beginning of self-knowledge — and self-knowledge is the beginning of change."</blockquote>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CHAT PANEL -->
+    <section class="assessment-chat">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <span>AI</span>
+        </div>
+        <div>
+          <strong>318 Coach</strong>
+          <span class="chat-status"><span class="status-dot"></span>Ready</span>
+        </div>
+        <button class="chat-reset" id="resetBtn" title="Restart assessment">↺ Restart</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages">
+        <!-- Messages injected by JS -->
+      </div>
+
+      <div class="chat-input-area">
+        <div class="chat-input-wrap">
+          <textarea
+            id="userInput"
+            class="chat-input"
+            placeholder="Type your response here…"
+            rows="1"
+          ></textarea>
+          <button class="chat-send" id="sendBtn" aria-label="Send">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+        <p class="chat-disclaimer">Your responses are used only to generate your assessment summary.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/assessment.js"></script>
+</body>
+</html>
